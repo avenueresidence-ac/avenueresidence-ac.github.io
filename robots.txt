@@ -1,11 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://avenueresidence.pages.dev/sitemap-ar.xml
-Sitemap: https://avenueresidence.pages.dev/sitemap-de.xml
-Sitemap: https://avenueresidence.pages.dev/sitemap-en.xml
-Sitemap: https://avenueresidence.pages.dev/sitemap-ru.xml
-Sitemap: https://avenueresidence.pages.dev/sitemapengeng.xml
-Sitemap: https://avenueresidence.pages.dev/sitemapimgar.xml
-Sitemap: https://avenueresidence.pages.dev/sitemapimgde.xml
-Sitemap: https://avenueresidence.pages.dev/sitemapimgru.xml
