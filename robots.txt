@@ -3,4 +3,4 @@ Allow: /
 Disallow:
 
 # XML Sitemap
-Sitemap: https://avenueresidence.pages.dev/sitemap-ar.xml
+Sitemap: https://avenueresidence-ac.github.io/sitemap-ar.xml
